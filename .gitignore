@@ -1,0 +1,5 @@
+.kiro/logs/
+.envrc
+*.un~
+*.bak
+*.kate-swp
